@@ -1,0 +1,11 @@
+## Pasta de compilação do C# (arquivos temporários)
+bin/
+obj/
+
+## Banco de dados local (para não mandar seus testes pro GitHub)
+*.db
+*.db-shm
+*.db-wal
+
+## Pastas do VS Code
+.vscode/
